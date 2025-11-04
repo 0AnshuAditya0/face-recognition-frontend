@@ -14,6 +14,10 @@ const geistMono = Geist_Mono({
 export const metadata = {
   title: "Face Recognition System",
   description: "Face recognition application with Next.js",
+  icons: {
+    icon: "./public/face-id.png",
+  }
+  
 };
 
 export default function RootLayout({ children }) {
